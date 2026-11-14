@@ -1,7 +1,6 @@
 name: Amazon ElastiCache
-description: Amazon ElastiCache is a fully managed in-memory caching service supporting Redis and Memcached.
-  ElastiCache makes it easy to deploy, operate, and scale popular open-source compatible in-memory data
-  stores, improving the performance of web applications.
+description: Amazon ElastiCache is a fully managed in-memory caching service supporting Redis and Memcached. ElastiCache makes it easy to deploy,
+  operate, and scale popular open-source compatible in-memory data stores, improving the performance of web applications.
 deliveryModel:
   model: saas
   open_source: false
@@ -29,7 +28,7 @@ accessModel:
   - plans
   - authentication
   - security
-  generated: '2026-11-06'
+  generated: '2026-11-13'
   method: derived
 image: https://a0.awsstatic.com/libra-css/images/logos/aws_logo_smile_1200x630.png
 url: https://aws.amazon.com/elasticache/
@@ -53,185 +52,48 @@ tags_raw:
 - In-Memory
 - Memcached
 - Redis
-apis:
-- aid: amazon-elasticache:amazon-elasticache-amazon-elasticache-api-api
-  name: Amazon ElastiCache Amazon ElastiCache API
-  description: >-
-    The Amazon ElastiCache API API from Amazon ElastiCache — 1 operation(s) for amazon elasticache api.
-  humanURL: https://aws.amazon.com/elasticache/
-  baseURL: https://elasticache.amazonaws.com
-  tags:
-  - Amazon ElastiCache API
-  properties:
-  - type: OpenAPI
-    url: openapi/amazon-elasticache-amazon-elasticache-api-api-openapi.yml
-  - type: Documentation
-    url: https://docs.aws.amazon.com/AmazonElastiCache/latest/red-ug/
-  - type: APIReference
-    url: https://docs.aws.amazon.com/AmazonElastiCache/latest/APIReference/
-  - type: GettingStarted
-    url: https://aws.amazon.com/elasticache/getting-started/
-  - type: Pricing
-    url: https://aws.amazon.com/elasticache/pricing/
-  - type: FAQ
-    url: https://aws.amazon.com/elasticache/faqs/
-  - type: JSONSchema
-    url: json-schema/amazon-elasticache-cache-cluster-schema.json
-  - type: JSONSchema
-    url: json-schema/amazon-elasticache-cachecluster-schema.json
-  - type: JSONSchema
-    url: json-schema/amazon-elasticache-create-cache-cluster-result-schema.json
-  - type: JSONLD
-    url: json-ld/amazon-elasticache-context.jsonld
-- aid: amazon-elasticache:amazon-elasticache-cache-parameter-group-api
-  name: Amazon ElastiCache Elasticache Cache Parameter Group API
-  description: >-
-    The Elasticache Cache Parameter Group API from Amazon ElastiCache — 5 operation(s) for elasticache
-    cache parameter group.
-  humanURL: https://aws.amazon.com/elasticache/
-  baseURL: https://elasticache.amazonaws.com
-  tags:
-  - Elasticache Cache Parameter Group
-  properties:
-  - type: OpenAPI
-    url: openapi/amazon-elasticache-cache-parameter-group-api-openapi.yml
-- aid: amazon-elasticache:amazon-elasticache-cache-security-group-api
-  name: Amazon ElastiCache Elasticache Cache Security Group API
-  description: >-
-    The Elasticache Cache Security Group API from Amazon ElastiCache — 3 operation(s) for elasticache
-    cache security group.
-  humanURL: https://aws.amazon.com/elasticache/
-  baseURL: https://elasticache.amazonaws.com
-  tags:
-  - Elasticache Cache Security Group
-  properties:
-  - type: OpenAPI
-    url: openapi/amazon-elasticache-cache-security-group-api-openapi.yml
-- aid: amazon-elasticache:amazon-elasticache-cache-subnet-group-api
-  name: Amazon ElastiCache Elasticache Cache Subnet Group API
-  description: >-
-    The Elasticache Cache Subnet Group API from Amazon ElastiCache — 4 operation(s) for elasticache cache
-    subnet group.
-  humanURL: https://aws.amazon.com/elasticache/
-  baseURL: https://elasticache.amazonaws.com
-  tags:
-  - Elasticache Cache Subnet Group
-  properties:
-  - type: OpenAPI
-    url: openapi/amazon-elasticache-cache-subnet-group-api-openapi.yml
-- aid: amazon-elasticache:amazon-elasticache-global-replication-group-api
-  name: Amazon ElastiCache Elasticache Global Replication Group API
-  description: >-
-    The Elasticache Global Replication Group API from Amazon ElastiCache — 5 operation(s) for elasticache
-    global replication group.
-  humanURL: https://aws.amazon.com/elasticache/
-  baseURL: https://elasticache.amazonaws.com
-  tags:
-  - Elasticache Global Replication Group
-  properties:
-  - type: OpenAPI
-    url: openapi/amazon-elasticache-global-replication-group-api-openapi.yml
-- aid: amazon-elasticache:amazon-elasticache-migration-api
-  name: Amazon ElastiCache Elasticache Migration API
-  description: >-
-    The Elasticache Migration API from Amazon ElastiCache — 3 operation(s) for elasticache migration.
-  humanURL: https://aws.amazon.com/elasticache/
-  baseURL: https://elasticache.amazonaws.com
-  tags:
-  - Elasticache Migration
-  properties:
-  - type: OpenAPI
-    url: openapi/amazon-elasticache-migration-api-openapi.yml
-- aid: amazon-elasticache:amazon-elasticache-operations-api
-  name: Amazon ElastiCache Elasticache Operations API
-  description: >-
-    The Elasticache Operations API from Amazon ElastiCache — 27 operation(s) for elasticache operations.
-  humanURL: https://aws.amazon.com/elasticache/
-  baseURL: https://elasticache.amazonaws.com
-  tags:
-  - Elasticache Operations
-  properties:
-  - type: OpenAPI
-    url: openapi/amazon-elasticache-operations-api-openapi.yml
-- aid: amazon-elasticache:amazon-elasticache-serverless-cache-api
-  name: Amazon ElastiCache Elasticache Serverless Cache API
-  description: >-
-    The Elasticache Serverless Cache API from Amazon ElastiCache — 4 operation(s) for elasticache serverless
-    cache.
-  humanURL: https://aws.amazon.com/elasticache/
-  baseURL: https://elasticache.amazonaws.com
-  tags:
-  - Elasticache Serverless Cache
-  properties:
-  - type: OpenAPI
-    url: openapi/amazon-elasticache-serverless-cache-api-openapi.yml
-- aid: amazon-elasticache:amazon-elasticache-serverless-cache-snapshot-api
-  name: Amazon ElastiCache Elasticache Serverless Cache Snapshot API
-  description: >-
-    The Elasticache Serverless Cache Snapshot API from Amazon ElastiCache — 4 operation(s) for elasticache
-    serverless cache snapshot.
-  humanURL: https://aws.amazon.com/elasticache/
-  baseURL: https://elasticache.amazonaws.com
-  tags:
-  - Elasticache Serverless Cache Snapshot
-  properties:
-  - type: OpenAPI
-    url: openapi/amazon-elasticache-serverless-cache-snapshot-api-openapi.yml
-- aid: amazon-elasticache:amazon-elasticache-snapshot-api
-  name: Amazon ElastiCache Elasticache Snapshot API
-  description: >-
-    The Elasticache Snapshot API from Amazon ElastiCache — 3 operation(s) for elasticache snapshot.
-  humanURL: https://aws.amazon.com/elasticache/
-  baseURL: https://elasticache.amazonaws.com
-  tags:
-  - Elasticache Snapshot
-  properties:
-  - type: OpenAPI
-    url: openapi/amazon-elasticache-snapshot-api-openapi.yml
-- aid: amazon-elasticache:amazon-elasticache-tag-api
-  name: Amazon ElastiCache Elasticache Tag API
-  description: The Elasticache Tag API from Amazon ElastiCache — 3 operation(s) for elasticache tag.
-  humanURL: https://aws.amazon.com/elasticache/
-  baseURL: https://elasticache.amazonaws.com
-  tags:
-  - Elasticache Tag
-  properties:
-  - type: OpenAPI
-    url: openapi/amazon-elasticache-tag-api-openapi.yml
-- aid: amazon-elasticache:amazon-elasticache-update-action-api
-  name: Amazon ElastiCache Elasticache Update Action API
-  description: >-
-    The Elasticache Update Action API from Amazon ElastiCache — 3 operation(s) for elasticache update
-    action.
-  humanURL: https://aws.amazon.com/elasticache/
-  baseURL: https://elasticache.amazonaws.com
-  tags:
-  - Elasticache Update Action
-  properties:
-  - type: OpenAPI
-    url: openapi/amazon-elasticache-update-action-api-openapi.yml
-- aid: amazon-elasticache:amazon-elasticache-user-api
-  name: Amazon ElastiCache Elasticache User API
-  description: The Elasticache User API from Amazon ElastiCache — 4 operation(s) for elasticache user.
-  humanURL: https://aws.amazon.com/elasticache/
-  baseURL: https://elasticache.amazonaws.com
-  tags:
-  - Elasticache User
-  properties:
-  - type: OpenAPI
-    url: openapi/amazon-elasticache-user-api-openapi.yml
-- aid: amazon-elasticache:amazon-elasticache-user-group-api
-  name: Amazon ElastiCache Elasticache User Group API
-  description: >-
-    The Elasticache User Group API from Amazon ElastiCache — 4 operation(s) for elasticache user group.
-  humanURL: https://aws.amazon.com/elasticache/
-  baseURL: https://elasticache.amazonaws.com
-  tags:
-  - Elasticache User Group
-  properties:
-  - type: OpenAPI
-    url: openapi/amazon-elasticache-user-group-api-openapi.yml
+maintainers:
+- FN: Kin Lane
+  email: kin@apievangelist.com
 common:
+- type: Spectral
+  url: rules/amazon-elasticache-spectral-rules.yml
+- type: Spectral
+  url: rules/amazon-elasticache-rules.yml
+- type: Spectral
+  url: rules/amazon-elasticache-jsonschema-spectral-rules.yml
+- type: Vocabulary
+  url: vocabulary/amazon-elasticache-vocabulary.yml
+- type: DataModel
+  url: data-model/amazon-elasticache-data-model.yml
+- type: CLI
+  url: cli/amazon-elasticache-cli.yml
+- type: ErrorCatalog
+  url: errors/amazon-elasticache-problem-types.yml
+- type: Conformance
+  url: conformance/amazon-elasticache-conformance.yml
+- type: LLMsTxt
+  url: llms/amazon-elasticache-llms.txt
+- type: MCPServer
+  url: mcp/amazon-elasticache-mcp.yml
+- type: SecurityTxt
+  url: well-known/amazon-elasticache-security.txt
+- type: SecurityTxt
+  url: well-known/amazon-elasticache-repost-security.txt
+- type: WellKnown
+  url: well-known/amazon-elasticache-well-known.yml
+- type: Hosts
+  url: hosts/amazon-elasticache-hosts.yml
+- type: Vendors
+  url: vendors/amazon-elasticache-vendors.yml
+- type: SDKs
+  url: packages/amazon-elasticache-packages.yml
+- type: Packages
+  url: packages/amazon-elasticache-packages.yml
+- type: Newsroom
+  url: https://aws.amazon.com/media/?nc2=h_sol_ind_med
+- type: GettingStarted
+  url: https://developer.amazon.com/frustration-free-setup
 - type: Plans
   url: plans/amazon-elasticache-plans-pricing.yml
 - type: RateLimits
@@ -352,6 +214,319 @@ common:
     description: Use ElastiCache as shared cache for Kubernetes workloads
 - type: Integrations
   url: https://aws.amazon.com/marketplace
+- type: UsageTerms
+  url: terms/amazon-elasticache-terms-of-service.yml
+- type: DataProcessing
+  url: privacy/amazon-elasticache-privacy-policy.yml
+- type: Attestations
+  url: compliance/amazon-elasticache-compliance.yml
+- type: Eligibility
+  url: eligibility/amazon-elasticache-eligibility.yml
+- type: AIPreferences
+  url: ai-preferences/amazon-elasticache-ai-preferences.yml
+apis:
+- aid: amazon-elasticache:amazon-elasticache-amazon-elasticache-api-api
+  name: Amazon ElastiCache Amazon ElastiCache API
+  description: The Amazon ElastiCache API API from Amazon ElastiCache — 1 operation(s) for amazon elasticache api.
+  humanURL: https://aws.amazon.com/elasticache/
+  baseURL: https://elasticache.amazonaws.com
+  tags:
+  - Amazon ElastiCache API
+  properties:
+  - type: OpenAPI
+    url: openapi/amazon-elasticache-amazon-elasticache-api-api-openapi.yml
+  - type: Documentation
+    url: https://docs.aws.amazon.com/AmazonElastiCache/latest/red-ug/
+  - type: APIReference
+    url: https://docs.aws.amazon.com/AmazonElastiCache/latest/APIReference/
+  - type: GettingStarted
+    url: https://aws.amazon.com/elasticache/getting-started/
+  - type: Pricing
+    url: https://aws.amazon.com/elasticache/pricing/
+  - type: FAQ
+    url: https://aws.amazon.com/elasticache/faqs/
+  - type: JSONSchema
+    url: json-schema/amazon-elasticache-cache-cluster-schema.json
+  - type: JSONSchema
+    url: json-schema/amazon-elasticache-cachecluster-schema.json
+  - type: JSONSchema
+    url: json-schema/amazon-elasticache-create-cache-cluster-result-schema.json
+  - type: JSONLD
+    url: json-ld/amazon-elasticache-context.jsonld
+- aid: amazon-elasticache:amazon-elasticache-cache-parameter-group-api
+  name: Amazon ElastiCache Elasticache Cache Parameter Group API
+  description: The Elasticache Cache Parameter Group API from Amazon ElastiCache — 5 operation(s) for elasticache cache parameter group.
+  humanURL: https://aws.amazon.com/elasticache/
+  baseURL: https://elasticache.amazonaws.com
+  tags:
+  - Elasticache Cache Parameter Group
+  properties:
+  - type: OpenAPI
+    url: openapi/amazon-elasticache-cache-parameter-group-api-openapi.yml
+  - type: JSONSchema
+    url: json-schema/amazon-elasticache-create-cache-parameter-group-message-schema.json
+  - type: JSONSchema
+    url: json-schema/amazon-elasticache-reset-cache-parameter-group-message-schema.json
+  - type: JSONSchema
+    url: json-schema/amazon-elasticache-describe-cache-parameter-groups-message-schema.json
+  - type: JSONSchema
+    url: json-schema/amazon-elasticache-modify-cache-parameter-group-message-schema.json
+  - type: JSONSchema
+    url: json-schema/amazon-elasticache-cache-parameter-groups-message-schema.json
+  - type: JSONSchema
+    url: json-schema/amazon-elasticache-delete-cache-parameter-group-message-schema.json
+- aid: amazon-elasticache:amazon-elasticache-cache-security-group-api
+  name: Amazon ElastiCache Elasticache Cache Security Group API
+  description: The Elasticache Cache Security Group API from Amazon ElastiCache — 3 operation(s) for elasticache cache security group.
+  humanURL: https://aws.amazon.com/elasticache/
+  baseURL: https://elasticache.amazonaws.com
+  tags:
+  - Elasticache Cache Security Group
+  properties:
+  - type: OpenAPI
+    url: openapi/amazon-elasticache-cache-security-group-api-openapi.yml
+  - type: JSONSchema
+    url: json-schema/amazon-elasticache-describe-cache-security-groups-message-schema.json
+  - type: JSONSchema
+    url: json-schema/amazon-elasticache-create-cache-security-group-message-schema.json
+  - type: JSONSchema
+    url: json-schema/amazon-elasticache-cache-security-group-message-schema.json
+  - type: JSONSchema
+    url: json-schema/amazon-elasticache-delete-cache-security-group-message-schema.json
+  - type: JSONSchema
+    url: json-schema/amazon-elasticache-create-cache-security-group-result-schema.json
+- aid: amazon-elasticache:amazon-elasticache-cache-subnet-group-api
+  name: Amazon ElastiCache Elasticache Cache Subnet Group API
+  description: The Elasticache Cache Subnet Group API from Amazon ElastiCache — 4 operation(s) for elasticache cache subnet group.
+  humanURL: https://aws.amazon.com/elasticache/
+  baseURL: https://elasticache.amazonaws.com
+  tags:
+  - Elasticache Cache Subnet Group
+  properties:
+  - type: OpenAPI
+    url: openapi/amazon-elasticache-cache-subnet-group-api-openapi.yml
+  - type: JSONSchema
+    url: json-schema/amazon-elasticache-create-cache-subnet-group-message-schema.json
+  - type: JSONSchema
+    url: json-schema/amazon-elasticache-describe-cache-subnet-groups-message-schema.json
+  - type: JSONSchema
+    url: json-schema/amazon-elasticache-modify-cache-subnet-group-message-schema.json
+  - type: JSONSchema
+    url: json-schema/amazon-elasticache-cache-subnet-group-message-schema.json
+  - type: JSONSchema
+    url: json-schema/amazon-elasticache-delete-cache-subnet-group-message-schema.json
+  - type: JSONSchema
+    url: json-schema/amazon-elasticache-create-cache-subnet-group-result-schema.json
+- aid: amazon-elasticache:amazon-elasticache-global-replication-group-api
+  name: Amazon ElastiCache Elasticache Global Replication Group API
+  description: The Elasticache Global Replication Group API from Amazon ElastiCache — 5 operation(s) for elasticache global replication group.
+  humanURL: https://aws.amazon.com/elasticache/
+  baseURL: https://elasticache.amazonaws.com
+  tags:
+  - Elasticache Global Replication Group
+  properties:
+  - type: OpenAPI
+    url: openapi/amazon-elasticache-global-replication-group-api-openapi.yml
+  - type: JSONSchema
+    url: json-schema/amazon-elasticache-modify-global-replication-group-message-schema.json
+  - type: JSONSchema
+    url: json-schema/amazon-elasticache-create-global-replication-group-message-schema.json
+  - type: JSONSchema
+    url: json-schema/amazon-elasticache-describe-global-replication-groups-message-schema.json
+  - type: JSONSchema
+    url: json-schema/amazon-elasticache-describe-global-replication-groups-result-schema.json
+  - type: JSONSchema
+    url: json-schema/amazon-elasticache-disassociate-global-replication-group-message-schema.json
+  - type: JSONSchema
+    url: json-schema/amazon-elasticache-delete-global-replication-group-message-schema.json
+- aid: amazon-elasticache:amazon-elasticache-migration-api
+  name: Amazon ElastiCache Elasticache Migration API
+  description: The Elasticache Migration API from Amazon ElastiCache — 3 operation(s) for elasticache migration.
+  humanURL: https://aws.amazon.com/elasticache/
+  baseURL: https://elasticache.amazonaws.com
+  tags:
+  - Elasticache Migration
+  properties:
+  - type: OpenAPI
+    url: openapi/amazon-elasticache-migration-api-openapi.yml
+  - type: JSONSchema
+    url: json-schema/amazon-elasticache-start-migration-message-schema.json
+  - type: JSONSchema
+    url: json-schema/amazon-elasticache-test-migration-message-schema.json
+  - type: JSONSchema
+    url: json-schema/amazon-elasticache-stop-migration-request-schema.json
+  - type: JSONSchema
+    url: json-schema/amazon-elasticache-start-migration-response-schema.json
+  - type: JSONSchema
+    url: json-schema/amazon-elasticache-test-migration-response-schema.json
+  - type: JSONSchema
+    url: json-schema/amazon-elasticache-stop-migration-response-schema.json
+- aid: amazon-elasticache:amazon-elasticache-operations-api
+  name: Amazon ElastiCache Elasticache Operations API
+  description: The Elasticache Operations API from Amazon ElastiCache — 27 operation(s) for elasticache operations.
+  humanURL: https://aws.amazon.com/elasticache/
+  baseURL: https://elasticache.amazonaws.com
+  tags:
+  - Elasticache Operations
+  properties:
+  - type: OpenAPI
+    url: openapi/amazon-elasticache-operations-api-openapi.yml
+  - type: JSONSchema
+    url: json-schema/amazon-elasticache-modify-replication-group-message-schema.json
+  - type: JSONSchema
+    url: json-schema/amazon-elasticache-modify-cache-cluster-message-schema.json
+  - type: JSONSchema
+    url: json-schema/amazon-elasticache-describe-reserved-cache-nodes-message-schema.json
+  - type: JSONSchema
+    url: json-schema/amazon-elasticache-describe-reserved-cache-nodes-offerings-message-schema.json
+  - type: JSONSchema
+    url: json-schema/amazon-elasticache-modify-replication-group-shard-configuration-message-schema.json
+  - type: JSONSchema
+    url: json-schema/amazon-elasticache-describe-events-message-schema.json
+- aid: amazon-elasticache:amazon-elasticache-serverless-cache-api
+  name: Amazon ElastiCache Elasticache Serverless Cache API
+  description: The Elasticache Serverless Cache API from Amazon ElastiCache — 4 operation(s) for elasticache serverless cache.
+  humanURL: https://aws.amazon.com/elasticache/
+  baseURL: https://elasticache.amazonaws.com
+  tags:
+  - Elasticache Serverless Cache
+  properties:
+  - type: OpenAPI
+    url: openapi/amazon-elasticache-serverless-cache-api-openapi.yml
+  - type: JSONSchema
+    url: json-schema/amazon-elasticache-create-serverless-cache-request-schema.json
+  - type: JSONSchema
+    url: json-schema/amazon-elasticache-modify-serverless-cache-request-schema.json
+  - type: JSONSchema
+    url: json-schema/amazon-elasticache-describe-serverless-caches-request-schema.json
+  - type: JSONSchema
+    url: json-schema/amazon-elasticache-describe-serverless-caches-response-schema.json
+  - type: JSONSchema
+    url: json-schema/amazon-elasticache-delete-serverless-cache-request-schema.json
+  - type: JSONSchema
+    url: json-schema/amazon-elasticache-create-serverless-cache-response-schema.json
+- aid: amazon-elasticache:amazon-elasticache-serverless-cache-snapshot-api
+  name: Amazon ElastiCache Elasticache Serverless Cache Snapshot API
+  description: The Elasticache Serverless Cache Snapshot API from Amazon ElastiCache — 4 operation(s) for elasticache serverless cache snapshot.
+  humanURL: https://aws.amazon.com/elasticache/
+  baseURL: https://elasticache.amazonaws.com
+  tags:
+  - Elasticache Serverless Cache Snapshot
+  properties:
+  - type: OpenAPI
+    url: openapi/amazon-elasticache-serverless-cache-snapshot-api-openapi.yml
+  - type: JSONSchema
+    url: json-schema/amazon-elasticache-describe-serverless-cache-snapshots-request-schema.json
+  - type: JSONSchema
+    url: json-schema/amazon-elasticache-create-serverless-cache-snapshot-request-schema.json
+  - type: JSONSchema
+    url: json-schema/amazon-elasticache-describe-serverless-cache-snapshots-response-schema.json
+  - type: JSONSchema
+    url: json-schema/amazon-elasticache-export-serverless-cache-snapshot-request-schema.json
+  - type: JSONSchema
+    url: json-schema/amazon-elasticache-delete-serverless-cache-snapshot-request-schema.json
+  - type: JSONSchema
+    url: json-schema/amazon-elasticache-create-serverless-cache-snapshot-response-schema.json
+- aid: amazon-elasticache:amazon-elasticache-snapshot-api
+  name: Amazon ElastiCache Elasticache Snapshot API
+  description: The Elasticache Snapshot API from Amazon ElastiCache — 3 operation(s) for elasticache snapshot.
+  humanURL: https://aws.amazon.com/elasticache/
+  baseURL: https://elasticache.amazonaws.com
+  tags:
+  - Elasticache Snapshot
+  properties:
+  - type: OpenAPI
+    url: openapi/amazon-elasticache-snapshot-api-openapi.yml
+  - type: JSONSchema
+    url: json-schema/amazon-elasticache-describe-snapshots-message-schema.json
+  - type: JSONSchema
+    url: json-schema/amazon-elasticache-create-snapshot-message-schema.json
+  - type: JSONSchema
+    url: json-schema/amazon-elasticache-describe-snapshots-list-message-schema.json
+  - type: JSONSchema
+    url: json-schema/amazon-elasticache-delete-snapshot-message-schema.json
+  - type: JSONSchema
+    url: json-schema/amazon-elasticache-create-snapshot-result-schema.json
+  - type: JSONSchema
+    url: json-schema/amazon-elasticache-delete-snapshot-result-schema.json
+- aid: amazon-elasticache:amazon-elasticache-tag-api
+  name: Amazon ElastiCache Elasticache Tag API
+  description: The Elasticache Tag API from Amazon ElastiCache — 3 operation(s) for elasticache tag.
+  humanURL: https://aws.amazon.com/elasticache/
+  baseURL: https://elasticache.amazonaws.com
+  tags:
+  - Elasticache Tag
+  properties:
+  - type: OpenAPI
+    url: openapi/amazon-elasticache-tag-api-openapi.yml
+  - type: JSONSchema
+    url: json-schema/amazon-elasticache-add-tags-to-resource-message-schema.json
+  - type: JSONSchema
+    url: json-schema/amazon-elasticache-remove-tags-from-resource-message-schema.json
+  - type: JSONSchema
+    url: json-schema/amazon-elasticache-list-tags-for-resource-message-schema.json
+  - type: JSONSchema
+    url: json-schema/amazon-elasticache-tag-list-message-schema.json
+- aid: amazon-elasticache:amazon-elasticache-update-action-api
+  name: Amazon ElastiCache Elasticache Update Action API
+  description: The Elasticache Update Action API from Amazon ElastiCache — 3 operation(s) for elasticache update action.
+  humanURL: https://aws.amazon.com/elasticache/
+  baseURL: https://elasticache.amazonaws.com
+  tags:
+  - Elasticache Update Action
+  properties:
+  - type: OpenAPI
+    url: openapi/amazon-elasticache-update-action-api-openapi.yml
+  - type: JSONSchema
+    url: json-schema/amazon-elasticache-describe-update-actions-message-schema.json
+  - type: JSONSchema
+    url: json-schema/amazon-elasticache-update-actions-message-schema.json
+  - type: JSONSchema
+    url: json-schema/amazon-elasticache-update-action-results-message-schema.json
+- aid: amazon-elasticache:amazon-elasticache-user-api
+  name: Amazon ElastiCache Elasticache User API
+  description: The Elasticache User API from Amazon ElastiCache — 4 operation(s) for elasticache user.
+  humanURL: https://aws.amazon.com/elasticache/
+  baseURL: https://elasticache.amazonaws.com
+  tags:
+  - Elasticache User
+  properties:
+  - type: OpenAPI
+    url: openapi/amazon-elasticache-user-api-openapi.yml
+  - type: JSONSchema
+    url: json-schema/amazon-elasticache-create-user-message-schema.json
+  - type: JSONSchema
+    url: json-schema/amazon-elasticache-user-schema.json
+  - type: JSONSchema
+    url: json-schema/amazon-elasticache-describe-users-message-schema.json
+  - type: JSONSchema
+    url: json-schema/amazon-elasticache-modify-user-message-schema.json
+  - type: JSONSchema
+    url: json-schema/amazon-elasticache-describe-users-result-schema.json
+  - type: JSONSchema
+    url: json-schema/amazon-elasticache-delete-user-message-schema.json
+- aid: amazon-elasticache:amazon-elasticache-user-group-api
+  name: Amazon ElastiCache Elasticache User Group API
+  description: The Elasticache User Group API from Amazon ElastiCache — 4 operation(s) for elasticache user group.
+  humanURL: https://aws.amazon.com/elasticache/
+  baseURL: https://elasticache.amazonaws.com
+  tags:
+  - Elasticache User Group
+  properties:
+  - type: OpenAPI
+    url: openapi/amazon-elasticache-user-group-api-openapi.yml
+  - type: JSONSchema
+    url: json-schema/amazon-elasticache-user-group-schema.json
+  - type: JSONSchema
+    url: json-schema/amazon-elasticache-create-user-group-message-schema.json
+  - type: JSONSchema
+    url: json-schema/amazon-elasticache-describe-user-groups-message-schema.json
+  - type: JSONSchema
+    url: json-schema/amazon-elasticache-modify-user-group-message-schema.json
+  - type: JSONSchema
+    url: json-schema/amazon-elasticache-describe-user-groups-result-schema.json
+  - type: JSONSchema
+    url: json-schema/amazon-elasticache-delete-user-group-message-schema.json
 integrations:
 - name: Sign in
 - name: Agent Mode
@@ -362,8 +537,10 @@ integrations:
 - name: Become a Channel Partner
 - name: Sell in AWS Marketplace
 - name: Manage Your Account
-maintainers:
-- FN: Kin Lane
-  email: kin@apievangelist.com
 x-parent: amazon-web-services
 x-relationship: product
+x-enrichment:
+  date: '2026-11-11'
+  status: enriched
+  artifacts_added: 3
+  pass: local-v6

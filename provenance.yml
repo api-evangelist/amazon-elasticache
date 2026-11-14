@@ -5,6 +5,9 @@ artifacts:
   agentic-access/amazon-elasticache-agentic-access.yml:
     method: generated
     evidence: declared in the artifact
+  ai-preferences/amazon-elasticache-ai-preferences.yml:
+    method: harvested
+    evidence: declared in the artifact
   arazzo/amazon-elasticache-audit-cluster-readiness-workflow.yml:
     method: derived
     evidence: Arazzo whose sourceDescriptions are our split specs (../openapi/)
@@ -32,6 +35,12 @@ artifacts:
   capabilities/amazon-elasticache-capability-edges.yml:
     method: unknown
     evidence: no authorship recorded
+  certification/status.yml:
+    method: unknown
+    evidence: no authorship recorded
+  cli/amazon-elasticache-cli.yml:
+    method: searched
+    evidence: declared in the artifact
   collections/amazon-elasticache-amazon-elasticache-api-api.opencollection.json:
     method: derived
     evidence: openapi/amazon-elasticache-amazon-elasticache-api-api
@@ -62,6 +71,21 @@ artifacts:
   collections/amazon-elasticache.postman_collection.json:
     method: derived
     evidence: openapi/amazon-elasticache
+  compliance/amazon-elasticache-compliance.yml:
+    method: harvested
+    evidence: declared in the artifact
+  conformance/amazon-elasticache-conformance.yml:
+    method: derived
+    evidence: declared in the artifact
+  data-model/amazon-elasticache-data-model.yml:
+    method: derived
+    evidence: declared in the artifact
+  eligibility/amazon-elasticache-eligibility.yml:
+    method: harvested
+    evidence: declared in the artifact
+  errors/amazon-elasticache-problem-types.yml:
+    method: derived
+    evidence: declared in the artifact
   examples/amazon-elasticache-cache-cluster-example.json:
     method: unknown
     evidence: no authorship recorded
@@ -80,6 +104,9 @@ artifacts:
   front-door-ai/2026-09-17.yml:
     method: unknown
     evidence: no authorship recorded
+  hosts/amazon-elasticache-hosts.yml:
+    method: derived
+    evidence: declared in the artifact
   integrations/_index.yml:
     method: generated
     evidence: carries an API Evangelist house phrase
@@ -89,7 +116,19 @@ artifacts:
   json-ld/amazon-elasticache-context.jsonld:
     method: unknown
     evidence: no authorship recorded
+  json-schema/amazon-elasticache-add-tags-to-resource-message-schema.json:
+    method: unknown
+    evidence: no authorship recorded
   json-schema/amazon-elasticache-cache-cluster-schema.json:
+    method: unknown
+    evidence: no authorship recorded
+  json-schema/amazon-elasticache-cache-parameter-groups-message-schema.json:
+    method: unknown
+    evidence: no authorship recorded
+  json-schema/amazon-elasticache-cache-security-group-message-schema.json:
+    method: unknown
+    evidence: no authorship recorded
+  json-schema/amazon-elasticache-cache-subnet-group-message-schema.json:
     method: unknown
     evidence: no authorship recorded
   json-schema/amazon-elasticache-cachecluster-schema.json:
@@ -98,7 +137,211 @@ artifacts:
   json-schema/amazon-elasticache-create-cache-cluster-result-schema.json:
     method: unknown
     evidence: no authorship recorded
+  json-schema/amazon-elasticache-create-cache-parameter-group-message-schema.json:
+    method: unknown
+    evidence: no authorship recorded
+  json-schema/amazon-elasticache-create-cache-security-group-message-schema.json:
+    method: unknown
+    evidence: no authorship recorded
+  json-schema/amazon-elasticache-create-cache-security-group-result-schema.json:
+    method: unknown
+    evidence: no authorship recorded
+  json-schema/amazon-elasticache-create-cache-subnet-group-message-schema.json:
+    method: unknown
+    evidence: no authorship recorded
+  json-schema/amazon-elasticache-create-cache-subnet-group-result-schema.json:
+    method: unknown
+    evidence: no authorship recorded
+  json-schema/amazon-elasticache-create-global-replication-group-message-schema.json:
+    method: unknown
+    evidence: no authorship recorded
+  json-schema/amazon-elasticache-create-serverless-cache-request-schema.json:
+    method: unknown
+    evidence: no authorship recorded
+  json-schema/amazon-elasticache-create-serverless-cache-response-schema.json:
+    method: unknown
+    evidence: no authorship recorded
+  json-schema/amazon-elasticache-create-serverless-cache-snapshot-request-schema.json:
+    method: unknown
+    evidence: no authorship recorded
+  json-schema/amazon-elasticache-create-serverless-cache-snapshot-response-schema.json:
+    method: unknown
+    evidence: no authorship recorded
+  json-schema/amazon-elasticache-create-snapshot-message-schema.json:
+    method: unknown
+    evidence: no authorship recorded
+  json-schema/amazon-elasticache-create-snapshot-result-schema.json:
+    method: unknown
+    evidence: no authorship recorded
+  json-schema/amazon-elasticache-create-user-group-message-schema.json:
+    method: unknown
+    evidence: no authorship recorded
+  json-schema/amazon-elasticache-create-user-message-schema.json:
+    method: unknown
+    evidence: no authorship recorded
+  json-schema/amazon-elasticache-delete-cache-parameter-group-message-schema.json:
+    method: unknown
+    evidence: no authorship recorded
+  json-schema/amazon-elasticache-delete-cache-security-group-message-schema.json:
+    method: unknown
+    evidence: no authorship recorded
+  json-schema/amazon-elasticache-delete-cache-subnet-group-message-schema.json:
+    method: unknown
+    evidence: no authorship recorded
+  json-schema/amazon-elasticache-delete-global-replication-group-message-schema.json:
+    method: unknown
+    evidence: no authorship recorded
+  json-schema/amazon-elasticache-delete-serverless-cache-request-schema.json:
+    method: unknown
+    evidence: no authorship recorded
+  json-schema/amazon-elasticache-delete-serverless-cache-snapshot-request-schema.json:
+    method: unknown
+    evidence: no authorship recorded
+  json-schema/amazon-elasticache-delete-snapshot-message-schema.json:
+    method: unknown
+    evidence: no authorship recorded
+  json-schema/amazon-elasticache-delete-snapshot-result-schema.json:
+    method: unknown
+    evidence: no authorship recorded
+  json-schema/amazon-elasticache-delete-user-group-message-schema.json:
+    method: unknown
+    evidence: no authorship recorded
+  json-schema/amazon-elasticache-delete-user-message-schema.json:
+    method: unknown
+    evidence: no authorship recorded
   json-schema/amazon-elasticache-describe-cache-clusters-result-schema.json:
+    method: unknown
+    evidence: no authorship recorded
+  json-schema/amazon-elasticache-describe-cache-parameter-groups-message-schema.json:
+    method: unknown
+    evidence: no authorship recorded
+  json-schema/amazon-elasticache-describe-cache-security-groups-message-schema.json:
+    method: unknown
+    evidence: no authorship recorded
+  json-schema/amazon-elasticache-describe-cache-subnet-groups-message-schema.json:
+    method: unknown
+    evidence: no authorship recorded
+  json-schema/amazon-elasticache-describe-events-message-schema.json:
+    method: unknown
+    evidence: no authorship recorded
+  json-schema/amazon-elasticache-describe-global-replication-groups-message-schema.json:
+    method: unknown
+    evidence: no authorship recorded
+  json-schema/amazon-elasticache-describe-global-replication-groups-result-schema.json:
+    method: unknown
+    evidence: no authorship recorded
+  json-schema/amazon-elasticache-describe-reserved-cache-nodes-message-schema.json:
+    method: unknown
+    evidence: no authorship recorded
+  json-schema/amazon-elasticache-describe-reserved-cache-nodes-offerings-message-schema.json:
+    method: unknown
+    evidence: no authorship recorded
+  json-schema/amazon-elasticache-describe-serverless-cache-snapshots-request-schema.json:
+    method: unknown
+    evidence: no authorship recorded
+  json-schema/amazon-elasticache-describe-serverless-cache-snapshots-response-schema.json:
+    method: unknown
+    evidence: no authorship recorded
+  json-schema/amazon-elasticache-describe-serverless-caches-request-schema.json:
+    method: unknown
+    evidence: no authorship recorded
+  json-schema/amazon-elasticache-describe-serverless-caches-response-schema.json:
+    method: unknown
+    evidence: no authorship recorded
+  json-schema/amazon-elasticache-describe-snapshots-list-message-schema.json:
+    method: unknown
+    evidence: no authorship recorded
+  json-schema/amazon-elasticache-describe-snapshots-message-schema.json:
+    method: unknown
+    evidence: no authorship recorded
+  json-schema/amazon-elasticache-describe-update-actions-message-schema.json:
+    method: unknown
+    evidence: no authorship recorded
+  json-schema/amazon-elasticache-describe-user-groups-message-schema.json:
+    method: unknown
+    evidence: no authorship recorded
+  json-schema/amazon-elasticache-describe-user-groups-result-schema.json:
+    method: unknown
+    evidence: no authorship recorded
+  json-schema/amazon-elasticache-describe-users-message-schema.json:
+    method: unknown
+    evidence: no authorship recorded
+  json-schema/amazon-elasticache-describe-users-result-schema.json:
+    method: unknown
+    evidence: no authorship recorded
+  json-schema/amazon-elasticache-disassociate-global-replication-group-message-schema.json:
+    method: unknown
+    evidence: no authorship recorded
+  json-schema/amazon-elasticache-export-serverless-cache-snapshot-request-schema.json:
+    method: unknown
+    evidence: no authorship recorded
+  json-schema/amazon-elasticache-list-tags-for-resource-message-schema.json:
+    method: unknown
+    evidence: no authorship recorded
+  json-schema/amazon-elasticache-modify-cache-cluster-message-schema.json:
+    method: unknown
+    evidence: no authorship recorded
+  json-schema/amazon-elasticache-modify-cache-parameter-group-message-schema.json:
+    method: unknown
+    evidence: no authorship recorded
+  json-schema/amazon-elasticache-modify-cache-subnet-group-message-schema.json:
+    method: unknown
+    evidence: no authorship recorded
+  json-schema/amazon-elasticache-modify-global-replication-group-message-schema.json:
+    method: unknown
+    evidence: no authorship recorded
+  json-schema/amazon-elasticache-modify-replication-group-message-schema.json:
+    method: unknown
+    evidence: no authorship recorded
+  json-schema/amazon-elasticache-modify-replication-group-shard-configuration-message-schema.json:
+    method: unknown
+    evidence: no authorship recorded
+  json-schema/amazon-elasticache-modify-serverless-cache-request-schema.json:
+    method: unknown
+    evidence: no authorship recorded
+  json-schema/amazon-elasticache-modify-user-group-message-schema.json:
+    method: unknown
+    evidence: no authorship recorded
+  json-schema/amazon-elasticache-modify-user-message-schema.json:
+    method: unknown
+    evidence: no authorship recorded
+  json-schema/amazon-elasticache-remove-tags-from-resource-message-schema.json:
+    method: unknown
+    evidence: no authorship recorded
+  json-schema/amazon-elasticache-reset-cache-parameter-group-message-schema.json:
+    method: unknown
+    evidence: no authorship recorded
+  json-schema/amazon-elasticache-start-migration-message-schema.json:
+    method: unknown
+    evidence: no authorship recorded
+  json-schema/amazon-elasticache-start-migration-response-schema.json:
+    method: unknown
+    evidence: no authorship recorded
+  json-schema/amazon-elasticache-stop-migration-request-schema.json:
+    method: unknown
+    evidence: no authorship recorded
+  json-schema/amazon-elasticache-stop-migration-response-schema.json:
+    method: unknown
+    evidence: no authorship recorded
+  json-schema/amazon-elasticache-tag-list-message-schema.json:
+    method: unknown
+    evidence: no authorship recorded
+  json-schema/amazon-elasticache-test-migration-message-schema.json:
+    method: unknown
+    evidence: no authorship recorded
+  json-schema/amazon-elasticache-test-migration-response-schema.json:
+    method: unknown
+    evidence: no authorship recorded
+  json-schema/amazon-elasticache-update-action-results-message-schema.json:
+    method: unknown
+    evidence: no authorship recorded
+  json-schema/amazon-elasticache-update-actions-message-schema.json:
+    method: unknown
+    evidence: no authorship recorded
+  json-schema/amazon-elasticache-user-group-schema.json:
+    method: unknown
+    evidence: no authorship recorded
+  json-schema/amazon-elasticache-user-schema.json:
     method: unknown
     evidence: no authorship recorded
   json-structure/amazon-elasticache-cache-cluster-structure.json:
@@ -116,7 +359,7 @@ artifacts:
   kin/checks-2026-10-23T222754.yml:
     method: generated
     evidence: Kin Score snapshot written by score.rb
-  kin/checks-2026-11-02T082323.yml:
+  kin/checks-2026-11-06T143934.yml:
     method: generated
     evidence: Kin Score snapshot written by score.rb
   kin/score-2026-09-23T000603.yml:
@@ -185,10 +428,18 @@ artifacts:
   kin/score-2026-11-02T082323.yml:
     method: generated
     evidence: Kin Score snapshot written by score.rb
-  openapi/_original/amazon-elasticache-openapi.yml:
-    method: harvested
-    evidence: found in openapi/_original/; the fetch URL and bytes were not recorded, so byte-identity
-      to the provider's source is unverified
+  kin/score-2026-11-06T143934.yml:
+    method: generated
+    evidence: Kin Score snapshot written by score.rb
+  llms/amazon-elasticache-llms-provenance.yml:
+    method: unknown
+    evidence: no authorship recorded
+  llms/amazon-elasticache-llms.txt:
+    method: unknown
+    evidence: no authorship recorded
+  mcp/amazon-elasticache-mcp.yml:
+    method: searched
+    evidence: declared in the artifact
   openapi/amazon-elasticache-amazon-elasticache-api-api-openapi.yml:
     method: unknown
     evidence: no authorship recorded
@@ -231,6 +482,12 @@ artifacts:
   openapi/amazon-elasticache-user-group-api-openapi.yml:
     method: unknown
     evidence: no authorship recorded
+  packages/amazon-elasticache-packages.yml:
+    method: searched
+    evidence: declared in the artifact
+  patterns/amazon-elasticache-patterns.yml:
+    method: derived
+    evidence: declared in the artifact
   plans/amazon-elasticache-plans-pricing.yml:
     method: searched
     evidence: declared in the artifact
@@ -240,10 +497,16 @@ artifacts:
   postman/amazon-elasticache.postman_collection.json:
     method: derived
     evidence: openapi/amazon-elasticache
+  privacy/amazon-elasticache-privacy-policy.yml:
+    method: harvested
+    evidence: declared in the artifact
   rate-limits/amazon-elasticache-rate-limits.yml:
     method: generated
     evidence: declared in the artifact
   rules/amazon-elasticache-jsonschema-spectral-rules.yml:
+    method: generated
+    evidence: declared in the artifact
+  rules/amazon-elasticache-rules.yml:
     method: generated
     evidence: declared in the artifact
   rules/amazon-elasticache-spectral-rules.yml:
@@ -262,8 +525,27 @@ artifacts:
     method: generated
     evidence: declared in the artifact
   smithy/elasticache-2015-02-02.json:
+    method: harvested
+    evidence: byte-identical to https://raw.githubusercontent.com/aws/api-models-aws/3cd98287b471c106254abd89279cc87308d38bfd/models/elasticache/service/2015-02-02/elasticache-2015-02-02.json
+      (sha256 2e120ce40dcc, fetched 2026-11-11T21:09:28+00:00)
+  terms/amazon-elasticache-terms-of-service.yml:
+    method: harvested
+    evidence: declared in the artifact
+  vendors/amazon-elasticache-vendors.yml:
     method: unknown
     evidence: no authorship recorded
   vocabulary/amazon-elasticache-vocabulary.yaml:
+    method: unknown
+    evidence: no authorship recorded
+  vocabulary/amazon-elasticache-vocabulary.yml:
+    method: derived
+    evidence: declared in the artifact
+  well-known/amazon-elasticache-repost-security.txt:
+    method: unknown
+    evidence: no authorship recorded
+  well-known/amazon-elasticache-security.txt:
+    method: unknown
+    evidence: no authorship recorded
+  well-known/amazon-elasticache-well-known.yml:
     method: unknown
     evidence: no authorship recorded
