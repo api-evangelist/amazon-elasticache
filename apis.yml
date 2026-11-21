@@ -1,3 +1,4 @@
+aid: amazon-elasticache
 name: Amazon ElastiCache
 description: Amazon ElastiCache is a fully managed in-memory caching service supporting Redis and Memcached. ElastiCache makes it easy to deploy,
   operate, and scale popular open-source compatible in-memory data stores, improving the performance of web applications.
@@ -28,7 +29,7 @@ accessModel:
   - plans
   - authentication
   - security
-  generated: '2026-11-13'
+  generated: '2026-11-20'
   method: derived
 image: https://a0.awsstatic.com/libra-css/images/logos/aws_logo_smile_1200x630.png
 url: https://aws.amazon.com/elasticache/
